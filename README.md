@@ -37,7 +37,8 @@
 - 배포
 
 ## 📖 ERD
-> 이미지 삽입 
+
+<img width="869" height="516" alt="Image" src="https://github.com/user-attachments/assets/177a021c-c9ca-42a2-b644-55f7f3d04782" />
 
 ## 🚀 트러블 슈팅
 
